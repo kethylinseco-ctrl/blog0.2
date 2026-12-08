@@ -1,0 +1,232 @@
+ 
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Amazônia Animal: conheça os animais e a biodiversidade da Floresta Amazônica.">
+    <title>Amazônia Animal | Conheça nossa fauna</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="cabecalho">
+        <div class="container topo">
+            <a href="#" class="logo">🌳 Amazônia Animal</a>
+
+            <nav class="navegacao" aria-label="Navegação principal">
+                <a href="#inicio">Início</a>
+                <a href="#animais">Animais</a>
+                <a href="#comentarios">Comentários</a>
+                <a href="#sobre">Sobre</a>
+            </nav>
+
+            <button id="tema-btn" class="tema-btn" type="button"
+                aria-label="Alternar tema" aria-pressed="false">
+                🌙 Tema escuro
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="hero-conteudo">
+                <span class="etiqueta">🌿 Biodiversidade brasileira</span>
+                <h1>Descubra os incríveis animais da Amazônia!</h1>
+                <p>
+                    Conheça a riqueza da fauna amazônica e descubra por que
+                    precisamos proteger esse importante patrimônio natural.
+                </p>
+                <a href="#animais" class="botao-principal">
+                    Conhecer os animais
+                </a>
+            </div>
+        </section>
+
+        <section class="introducao container">
+            <h2>Bem-vindo ao Amazônia Animal!</h2>
+            <p>
+                A Floresta Amazônica abriga uma enorme diversidade de animais.
+                Neste espaço, você poderá conhecer algumas espécies, descobrir
+                curiosidades e aprender sobre a importância da preservação ambiental.
+            </p>
+        </section>
+
+        <section class="animais container" id="animais">
+            <div class="secao-titulo">
+                <span>🐾 Conheça a fauna</span>
+                <h2>Animais da Amazônia</h2>
+                <p>Conheça algumas espécies que fazem parte desse ecossistema.</p>
+            </div>
+
+            <div class="grade-animais">
+
+                <article class="animal-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=800"
+                        alt="Onça-pintada em seu ambiente natural"
+                        loading="lazy">
+
+                    <div class="animal-conteudo">
+                        <h3>🐆 Onça-pintada</h3>
+                        <p>
+                            A onça-pintada é um dos maiores felinos das Américas.
+                            É uma excelente nadadora e possui papel importante
+                            no equilíbrio da cadeia alimentar.
+                        </p>
+                        <button class="curtir-btn" data-animal="onca" type="button">
+                            ❤️ Curtir <span class="contador">0</span>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="animal-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=800"
+                        alt="Arara colorida"
+                        loading="lazy">
+
+                    <div class="animal-conteudo">
+                        <h3>🦜 Arara-azul</h3>
+                        <p>
+                            A arara-azul é uma ave conhecida por suas penas
+                            azuis e pelo bico forte. Alimenta-se principalmente
+                            de sementes e frutos.
+                        </p>
+                        <button class="curtir-btn" data-animal="arara" type="button">
+                            ❤️ Curtir <span class="contador">0</span>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="animal-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=800"
+                        alt="Boto em ambiente aquático"
+                        loading="lazy">
+
+                    <div class="animal-conteudo">
+                        <h3>🐬 Boto-cor-de-rosa</h3>
+                        <p>
+                            O boto-cor-de-rosa é um mamífero aquático encontrado
+                            nos rios amazônicos. Possui grande importância
+                            para a biodiversidade dos ambientes de água doce.
+                        </p>
+                        <button class="curtir-btn" data-animal="boto" type="button">
+                            ❤️ Curtir <span class="contador">0</span>
+                        </button>
+                    </div>
+                </article>
+
+                <article class="animal-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1480044965905-02098d419e96?w=800"
+                        alt="Ave tucano com bico colorido"
+                        loading="lazy">
+
+                    <div class="animal-conteudo">
+                        <h3>🐦 Tucano</h3>
+                        <p>
+                            O tucano chama atenção pelo seu bico colorido.
+                            Alimenta-se de frutos e também contribui para
+                            a dispersão de sementes na floresta.
+                        </p>
+                        <button class="curtir-btn" data-animal="tucano" type="button">
+                            ❤️ Curtir <span class="contador">0</span>
+                        </button>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <section class="preservacao">
+            <div class="container preservacao-conteudo">
+                <h2>🌎 Preserve a Amazônia!</h2>
+                <p>
+                    Proteger a floresta é proteger os animais, os rios,
+                    as plantas e o futuro das próximas gerações.
+                    Cada atitude consciente faz a diferença.
+                </p>
+            </div>
+        </section>
+
+        <section class="comentarios container" id="comentarios">
+            <div class="secao-titulo">
+                <span>💬 Espaço colaborativo</span>
+                <h2>Deixe seu comentário</h2>
+                <p>Compartilhe o que você aprendeu sobre os animais amazônicos.</p>
+            </div>
+
+            <form id="form-comentario" class="form-comentario">
+                <label for="nome">Seu nome</label>
+                <input
+                    type="text"
+                    id="nome"
+                    placeholder="Digite seu nome"
+                    maxlength="40"
+                    required>
+
+                <label for="mensagem">Seu comentário</label>
+                <textarea
+                    id="mensagem"
+                    placeholder="Escreva seu comentário..."
+                    rows="4"
+                    maxlength="500"
+                    required></textarea>
+
+                <button type="submit" class="botao-principal">
+                    Publicar comentário
+                </button>
+            </form>
+
+            <div class="lista-comentarios">
+                <h3>Comentários publicados</h3>
+                <div id="comentarios-lista" aria-live="polite">
+                    <p class="sem-comentarios">Nenhum comentário publicado ainda.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="sobre container" id="sobre">
+            <h2>Sobre o projeto</h2>
+            <p>
+                O Amazônia Animal é um projeto educativo desenvolvido para
+                compartilhar informações sobre os animais da Floresta Amazônica,
+                incentivar a conscientização ambiental e promover a colaboração
+                entre os visitantes.
+            </p>
+
+            <h3>Autoria e referências</h3>
+            <p>
+                Projeto desenvolvido por: <strong>Seu nome aqui</strong>.
+            </p>
+            <ul class="referencias">
+                <li>
+                    <a href="https://www.wwf.org.br/" target="_blank" rel="noopener noreferrer">
+                        WWF-Brasil – Conservação da natureza
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.gov.br/mma/pt-br" target="_blank" rel="noopener noreferrer">
+                        Ministério do Meio Ambiente
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.icmbio.gov.br/" target="_blank" rel="noopener noreferrer">
+                        ICMBio – Biodiversidade brasileira
+                    </a>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>🌳 Amazônia Animal © 2026 - Projeto educativo de conscientização ambiental.</p>
+        <p>Desenvolvido com HTML, CSS e JavaScript.</p>
+    </footer>
+
+</body>
+</html>

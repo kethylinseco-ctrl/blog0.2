@@ -1,0 +1,522 @@
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --verde: #176b3a;
+    --verde-escuro: #104b2b;
+    --verde-claro: #e8f5e9;
+    --fundo: #f7faf7;
+    --cartao: #ffffff;
+    --texto: #26352b;
+    --texto-secundario: #647267;
+    --borda: #dce8dd;
+    --sombra: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    line-height: 1.6;
+    transition: background 0.3s, color 0.3s;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+/* TEMA ESCURO */
+
+body.tema-escuro {
+    --fundo: #17231b;
+    --cartao: #243329;
+    --texto: #edf5ee;
+    --texto-secundario: #c0cec2;
+    --borda: #3c5141;
+    --verde-claro: #294532;
+    --sombra: 0 5px 18px rgba(0, 0, 0, 0.25);
+}
+
+body.tema-escuro .cabecalho {
+    background: #142019;
+}
+
+body.tema-escuro .animal-card,
+body.tema-escuro .form-comentario,
+body.tema-escuro .comentario-card {
+    background: var(--cartao);
+}
+
+body.tema-escuro input,
+body.tema-escuro textarea {
+    background: #19271e;
+    color: white;
+    border-color: var(--borda);
+}
+
+body.tema-escuro .introducao,
+body.tema-escuro .sobre {
+    color: var(--texto);
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    background: var(--verde-escuro);
+    color: white;
+    padding: 15px 0;
+}
+
+.topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    text-decoration: none;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.navegacao {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.navegacao a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.navegacao a:hover {
+    color: #b9e8bd;
+}
+
+.tema-btn {
+    background: white;
+    color: var(--verde-escuro);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.tema-btn:hover {
+    background: #d8f0dc;
+}
+
+/* SEÇÃO PRINCIPAL */
+
+.hero {
+    min-height: 430px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+
+    background:
+        linear-gradient(rgba(0, 40, 15, 0.65), rgba(0, 40, 15, 0.75)),
+        url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5?w=1600")
+        center/cover no-repeat;
+}
+
+.hero-conteudo {
+    max-width: 750px;
+}
+
+.etiqueta {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.18);
+    padding: 8px 16px;
+    border-radius: 20px;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(30px, 5vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* BOTÕES */
+
+.botao-principal {
+    display: inline-block;
+    background: var(--verde);
+    color: white;
+    padding: 13px 22px;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero .botao-principal {
+    background: #ffffff;
+    color: #176b3a;
+}
+
+.botao-principal:hover {
+    background: var(--verde-escuro);
+    color: white;
+    transform: translateY(-2px);
+}
+
+/* INTRODUÇÃO */
+
+.introducao {
+    text-align: center;
+    padding: 65px 15px 40px;
+}
+
+.introducao h2,
+.sobre h2 {
+    color: var(--verde);
+    font-size: 29px;
+    margin-bottom: 15px;
+}
+
+.introducao p {
+    max-width: 800px;
+    margin: auto;
+    color: var(--texto-secundario);
+}
+
+/* TÍTULOS DAS SEÇÕES */
+
+.secao-titulo {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.secao-titulo span {
+    color: var(--verde);
+    font-weight: bold;
+}
+
+.secao-titulo h2 {
+    font-size: 30px;
+    margin: 8px 0;
+}
+
+.secao-titulo p {
+    color: var(--texto-secundario);
+}
+
+/* CARTÕES DOS ANIMAIS */
+
+.animais {
+    padding-top: 40px;
+    padding-bottom: 70px;
+}
+
+.grade-animais {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.animal-card {
+    background: var(--cartao);
+    border: 1px solid var(--borda);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--sombra);
+    flex: 1 1 240px;
+    max-width: 360px;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s;
+}
+
+.animal-card:hover {
+    transform: translateY(-6px);
+}
+
+.animal-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.animal-conteudo {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.animal-conteudo h3 {
+    color: var(--verde);
+    margin-bottom: 10px;
+    font-size: 21px;
+}
+
+.animal-conteudo p {
+    color: var(--texto-secundario);
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+.curtir-btn {
+    background: var(--verde-claro);
+    color: var(--verde);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    padding: 11px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.curtir-btn:hover {
+    background: var(--verde);
+    color: white;
+}
+
+.curtir-btn:focus-visible,
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #e5a900;
+    outline-offset: 3px;
+}
+
+/* PRESERVAÇÃO */
+
+.preservacao {
+    background: var(--verde-escuro);
+    color: white;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+.preservacao-conteudo {
+    max-width: 800px;
+}
+
+.preservacao h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+/* COMENTÁRIOS */
+
+.comentarios {
+    padding-top: 70px;
+    padding-bottom: 70px;
+}
+
+.form-comentario {
+    background: var(--cartao);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: var(--sombra);
+    border: 1px solid var(--borda);
+    max-width: 750px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-comentario label {
+    font-weight: bold;
+}
+
+.form-comentario input,
+.form-comentario textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid var(--borda);
+    border-radius: 7px;
+    font-family: inherit;
+    font-size: 15px;
+    background: var(--fundo);
+    color: var(--texto);
+}
+
+.form-comentario textarea {
+    resize: vertical;
+}
+
+.form-comentario button {
+    align-self: flex-start;
+}
+
+.lista-comentarios {
+    max-width: 750px;
+    margin: 40px auto 0;
+}
+
+.lista-comentarios h3 {
+    margin-bottom: 20px;
+}
+
+.comentario-card {
+    background: var(--cartao);
+    border-left: 4px solid var(--verde);
+    border-radius: 8px;
+    padding: 17px;
+    margin-bottom: 15px;
+    box-shadow: var(--sombra);
+}
+
+.comentario-card strong {
+    color: var(--verde);
+}
+
+.comentario-card p {
+    margin-top: 7px;
+    overflow-wrap: anywhere;
+}
+
+.data-comentario {
+    color: var(--texto-secundario);
+    font-size: 12px;
+}
+
+.sem-comentarios {
+    color: var(--texto-secundario);
+}
+
+/* SOBRE O PROJETO */
+
+.sobre {
+    padding: 40px 15px 65px;
+}
+
+.sobre h3 {
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: var(--verde);
+}
+
+.sobre p {
+    color: var(--texto-secundario);
+}
+
+.referencias {
+    padding-left: 22px;
+    margin-top: 10px;
+}
+
+.referencias a {
+    color: var(--verde);
+}
+
+body.tema-escuro .referencias a {
+    color: #9ed9a9;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    background: #123c25;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 14px;
+}
+
+.rodape p + p {
+    margin-top: 5px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .topo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navegacao {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero {
+        min-height: 380px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .grade-animais {
+        justify-content: center;
+    }
+
+    .animal-card {
+        flex: 1 1 280px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .navegacao {
+        gap: 10px;
+    }
+
+    .navegacao a {
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 45px 15px;
+    }
+
+    .secao-titulo h2 {
+        font-size: 25px;
+    }
+
+    .animal-card {
+        max-width: 100%;
+    }
+
+    .form-comentario {
+        padding: 18px;
+    }
+
+    .rodape {
+        font-size: 12px;
+    }
+}
